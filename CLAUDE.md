@@ -27,24 +27,6 @@ clone from the template. Complete setup before any other work:
 
 Do not proceed with any other work until these steps are complete.
 
-## Task Observer (meta-skill)
-
-Note: this requires `.claude/skills/task-observer/` and refers to a local skill installed via symlink (not committed). Source: https://github.com/rebelytics/one-skill-to-rule-them-all
-
-At the start of any task-oriented session — any interaction where you will use
-tools and produce deliverables — invoke the task-observer skill before beginning
-work. This ensures skill improvement opportunities are captured throughout the
-session.
-
-When loading any skill, check the observation log at
-`~/.claude/skill-commons/skill-observations/log.md` for OPEN observations tagged
-to that skill. Apply their insights to the current work, even if the skill file
-hasn't been updated yet.
-
-When the user signals they are wrapping up or archiving a session (e.g. "done",
-"that's all", "wrapping up", "archive this"), proactively remind them to ask
-"Any observations logged?" before closing.
-
 ## Setup
 
 ```shell
